@@ -1,10 +1,10 @@
-# Game Tracker (Front-end) 🕹️
+# Game Tracker (Front-end)
 
 Este é o front-end do projeto Game Tracker, desenvolvido com HTML, CSS e Vanilla JavaScript.
 
 O projeto atende rigorosamente aos critérios estabelecidos de SPA (Single Page Application) sem o uso de frameworks engessados como React ou Angular. Foi utilizado Bootstrap para layout base, em conjunto com regras customizadas de CSS para estilização avançada (como efeitos de hover, cards em grid e badges coloridos).
 
-# 🚀 Tecnologias Utilizadas
+# Tecnologias Utilizadas
 
 - HTML5
 - CSS3 (Variáveis, Grid, Efeitos de transição)
@@ -12,11 +12,11 @@ O projeto atende rigorosamente aos critérios estabelecidos de SPA (Single Page 
 - Bootstrap 5 (Apenas via CDN para responsividade básica e modal)
 - FontAwesome (Ícones)
 
-# 📋 Pré-requisitos
+# Pré-requisitos
 
 Para que a interface funcione corretamente, a API do Back-end deste projeto deve estar rodando localmente na sua máquina na porta 5000 (http://127.0.0.1:5000).
 
-# 🔧 Como Executar
+# Como Executar
 
 1. Baixe o arquivo index.html.
 2. Abra a pasta onde o arquivo foi salvo.
@@ -24,7 +24,7 @@ Para que a interface funcione corretamente, a API do Back-end deste projeto deve
 
 A aplicação vai consumir automaticamente as rotas da API em localhost:5000.
 
-# ✨ Funcionalidades
+# Funcionalidades
 
 - Adicionar Jogo: Formulário dinâmico que envia dados via método POST.
 - Listagem: Carregamento inicial da página consome o método GET para listar todos os jogos em formato de Cards interativos.
