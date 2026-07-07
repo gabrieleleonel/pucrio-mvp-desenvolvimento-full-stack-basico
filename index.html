@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Tracker</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <header class="header-custom text-center">
+      <div class="container">
+        <h1 class="display-4"><i class="fas fa-gamepad"></i> Game Tracker</h1>
+        <p class="lead">Seu catálogo pessoal de jogos</p>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="custom-form-container shadow">
+        <h3 class="mb-4">Adicionar Novo Jogo</h3>
+        <form id="game-form" onsubmit="addGame(event)">
+          <div class="row g-3">
+            <div class="col-md-5">
+              <input
+                type="text"
+                class="form-control"
+                id="title"
+                placeholder="Título do Jogo"
+                required
+              />
+            </div>
+            <div class="col-md-4">
+              <input
+                type="text"
+                class="form-control"
+                id="platform"
+                placeholder="Platforma (ex: PC, PS5)"
+                required
+              />
+            </div>
+            <div class="col-md-3">
+              <select class="form-select" id="status" required>
+                <option value="" disabled selected>Status...</option>
+                <option value="Quero Jogar">Quero Jogar</option>
+                <option value="Jogando">Jogando</option>
+                <option value="Finalizado">Finalizado</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <input
+                type="text"
+                class="form-control"
+                id="urlImage"
+                placeholder="Capa"
+              />
+            </div>
+
+            <div class="col-12 mt-3">
+              <button type="submit" class="btn btn-custom w-100">
+                <i class="fas fa-plus"></i> Salvar Jogo
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <h3 class="mb-4">Minha Biblioteca</h3>
+
+      <div id="loading" class="text-center my-5">
+        <div class="spinner-border text-light" role="status"></div>
+        <p class="mt-2">Carregando seus jogos...</p>
+      </div>
+
+      <div
+        class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"
+        id="games-grid"
+      ></div>
+    </div>
+
+    <div id="message-box"></div>
+
+    <div
+      class="modal fade"
+      id="editModal"
+      tabindex="-1"
+      aria-labelledby="editModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="editModalLabel">
+              <i class="fas fa-edit"></i> Editar Jogo
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <form id="edit-form" onsubmit="saveEdit(event)">
+            <div class="modal-body">
+              <!-- Input escondido para guardar o ID do jogo que está sendo editado -->
+              <input type="hidden" id="edit-id" />
+
+              <div class="mb-3">
+                <label for="edit-title" class="form-label"
+                  >Título do Jogo</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="edit-title"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="edit-platform" class="form-label"
+                  >Plataforma</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="edit-platform"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="edit-status" class="form-label">Status</label>
+                <select class="form-select" id="edit-status" required>
+                  <option value="Quero Jogar">Quero Jogar</option>
+                  <option value="Jogando">Jogando</option>
+                  <option value="Finalizado">Finalizado</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="edit-urlImage" class="form-label">URL da Imagem</label>
+                <input type="urlImage" class="form-control" id="edit-urlImage" />
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Cancelar
+              </button>
+              <button type="submit" class="btn btn-custom">
+                Salvar Alterações
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

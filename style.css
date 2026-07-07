@@ -1,0 +1,117 @@
+:root {
+  --primary-bg: #22594f;
+  --secondary-bg: #4d8c6f;
+  --accent-color: #041326;
+  --text-light: #041326;
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-light);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding-bottom: 50px;
+}
+
+.header-custom {
+  background: linear-gradient(135deg, var(--secondary-bg) 0%, #0f3460 100%);
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+  border-bottom: 4px solid var(--accent-color);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.game-card {
+  background-color: var(--secondary-bg);
+  border: none;
+  border-radius: 15px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(233, 69, 96, 0.2);
+}
+
+.card-title {
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+.badge-quero-jogar {
+  background-color: #f2a74b;
+  color: #fff;
+}
+.badge-jogando {
+  background-color: #3498db;
+  color: #fff;
+}
+.badge-finalizado {
+  background-color: #2ecc71;
+  color: #fff;
+}
+
+.custom-form-container {
+  background-color: var(--secondary-bg);
+  padding: 2rem;
+  border-radius: 15px;
+  margin-bottom: 3rem;
+}
+
+.form-control,
+.form-select {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.form-select option {
+  background-color: var(
+    --primary-bg
+  );
+  color: var(--text-light);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 0.25rem rgba(233, 69, 96, 0.25);
+}
+
+.btn-custom {
+  background-color: var(--accent-color);
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+.btn-custom:hover {
+  background-color: #22594f;
+  color: white;
+}
+
+#message-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 15px 25px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  display: none;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: var(--primary-bg);
+  color: var(--text-light);
+  border: 1px solid var(--accent-color);
+}
+.modal-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.modal-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
