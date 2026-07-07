@@ -41,7 +41,7 @@ async function loadGames() {
       card.innerHTML = `
                         <div class="card game-card h-100 p-3 shadow-sm">
                             <!-- Imagem no topo do card -->
-                            <img src="${game.url_image || "https://via.placeholder.com/300x200/16213e/e94560?text=Sem+Imagem"}" alt="${game.title}" class="game-card-img" />
+                            <img src="${game.url_image || ""}" alt="${game.title}" class="game-card-img" />
                             
                             <div class="card-body">
                                 <div class="d-flex justify-content-between align-items-start mb-2">
